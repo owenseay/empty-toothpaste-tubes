@@ -7,10 +7,10 @@
   <meta name="description" content="A community art project in Charleston, WV. Donate your empty toothpaste tube. Filled with plaster. Displayed forever.">
   <meta property="og:title" content="Empty Toothpaste Tubes">
   <meta property="og:description" content="A community art project collecting empty toothpaste tubes, filling them with plaster, and displaying them in Charleston, WV.">
-  <meta property="og:image" content="emptytubeicon.jpg">
+  <meta property="og:image" content="https://emptytoothpastetubes.com/images/emptytubeicon.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://emptytoothpastetubes.com">
-  <link rel="icon" type="image/webp" href="tube-no-bg.webp">
+  <link rel="icon" type="image/webp" href="../images/tube-no-bg.webp">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@400;600;700&display=swap');
 
@@ -589,7 +589,7 @@
 
   <!-- HERO -->
   <section class="hero">
-    <img src="tube-no-bg.webp" alt="Toothpaste tube" class="hero-logo">
+    <img src="../images/tube-no-bg.webp" alt="Toothpaste tube" class="hero-logo">
     <h1>Empty<br>Toothpaste<br><span>Tubes</span></h1>
     <p class="tagline">Collecting all of the empty toothpaste tubes in Charleston, WV and then displaying them in public.</p>
     <div class="scroll-hint"></div>
@@ -614,7 +614,7 @@
     <h2>The Tubes</h2>
     <div class="video-wrapper">
       <video controls preload="metadata">
-        <source src="empty-toothpaste-tubes-compressed.mp4" type="video/mp4">
+        <source src="../videos/empty-toothpaste-tubes-compressed.mp4" type="video/mp4">
         Your browser doesn't support video.
       </video>
     </div>
@@ -787,7 +787,7 @@
         card.style.setProperty('--shuffle-delay', (Math.random() * -8).toFixed(1) + 's');
 
         card.innerHTML = `
-          <img src="tubes/${tube.image}" alt="Tube #${tube.number}" loading="lazy">
+          <img src="../tubes/${tube.image}" alt="Tube #${tube.number}" loading="lazy">
           <div class="tube-info">
             #${tube.number}${tube.donor ? ' &mdash; ' + tube.donor : ''}
           </div>
@@ -795,7 +795,7 @@
 
         card.addEventListener('click', () => {
           const lb = document.getElementById('lightbox');
-          lb.querySelector('img').src = `tubes/${tube.image}`;
+          lb.querySelector('img').src = `../tubes/${tube.image}`;
           document.getElementById('lightbox-info').textContent =
             `#${tube.number}${tube.donor ? ' — ' + tube.donor : ''}`;
           lb.classList.add('active');
