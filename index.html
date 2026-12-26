@@ -680,7 +680,6 @@
         const img = new Image();
         img.src = photo.image;
         img.alt = photo.caption || '';
-        img.loading = 'lazy';
         card.appendChild(img);
 
         if (photo.caption) {
